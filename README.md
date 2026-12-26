@@ -1,6 +1,7 @@
 # 🏙️⚡💬 
 
-A Streamlit chatbot for critiquing Human-Robot Interaction studies using Google's Gemini & Vertex AI Platforms.
+A Streamlit chatbot for critiquing sociology user studies using Google's Gemini & Vertex AI Platforms.
+
 ### How to run it on your own machine
 
 1. Download the code as a .zip file using the **"<> Code"** button above, then unzip it and place it in your downloads folder.
