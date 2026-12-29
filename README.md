@@ -1,6 +1,6 @@
 # 🏙️⚡💬 
 
-A Streamlit chatbot for critiquing sociology user studies using Google's Gemini & Vertex AI Platforms.
+A Streamlit chatbot for critiquing sociology user studies using Google's Gemini & Vertex AI Platforms. No dialogue from this chatbot constitutes medical or clinical advise. It is important to note that this device is for research and educational purposes only, this device is not FDA approved for clinical use or otherwise.
 
 ### How to run it on your own machine
 
